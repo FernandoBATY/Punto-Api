@@ -1,0 +1,215 @@
+/* Contenedor general */
+.historial-container {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    min-height: 100vh;
+}
+
+/* Header */
+.historial-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+    .historial-header h1 {
+        font-size: 2rem;
+        color: #2563eb;
+    }
+
+.header-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+/* Botones */
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+}
+
+    .btn-primary:hover {
+        background-color: #3b82f6;
+    }
+
+.btn-secondary {
+    background-color: #6b7280;
+    color: white;
+}
+
+    .btn-secondary:hover {
+        background-color: #4b5563;
+    }
+
+.btn-danger {
+    background-color: #ef4444;
+    color: white;
+}
+
+    .btn-danger:hover {
+        background-color: #dc2626;
+    }
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+    .btn-success:hover {
+        background-color: #218838;
+    }
+
+/* Error */
+.error-message {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #374151;
+}
+
+/* No Orders */
+.no-orders {
+    text-align: center;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.no-orders-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.no-orders h2 {
+    margin-bottom: 0.5rem;
+    color: #2563eb;
+}
+
+/* Orden Card */
+.orden-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.5rem;
+}
+
+.orden-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.orden-info h3 {
+    margin: 0;
+    color: #2563eb;
+}
+
+.orden-fecha {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+/* Orden Details */
+.orden-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.orden-items h4 {
+    margin-bottom: 0.5rem;
+    color: #1f2937;
+}
+
+.orden-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.item-info {
+    display: flex;
+    gap: 1rem;
+}
+
+.item-nombre {
+    font-weight: bold;
+    color: #374151;
+}
+
+.item-cantidad {
+    color: #6b7280;
+}
+
+.item-precio {
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.no-items {
+    color: #6b7280;
+}
+
+/* Totals */
+.orden-totals {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    gap: 0.25rem;
+    text-align: right;
+}
+
+.total-row {
+    font-weight: bold;
+    font-size: 1rem;
+    color: #1f2937;
+}
+
+.total-amount {
+    color: #2563eb;
+}
+
+.payment-date {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* Actions */
+.orden-actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}

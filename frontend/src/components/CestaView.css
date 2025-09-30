@@ -1,0 +1,221 @@
+/* Contenedor principal */
+.cesta-container {
+    min-height: 100vh;
+    padding: 2rem;
+    background: linear-gradient(135deg, #fff8f3, #ffffff);
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Header con badge */
+.cesta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.cesta-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #ff7f32;
+    display: flex;
+    align-items: center;
+}
+
+.cesta-badge {
+    background: #ff7f32;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-left: 0.5rem;
+}
+
+/* Grid de productos */
+.cesta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.8rem;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 6rem; /* espacio para el footer fijo */
+}
+
+/* Tarjeta de producto */
+.cesta-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 1.2rem;
+    text-align: center;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    .cesta-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+/* Imagen */
+.cesta-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    transition: transform 0.3s;
+}
+
+.cesta-card:hover .cesta-img {
+    transform: scale(1.05);
+}
+
+/* Nombre */
+.cesta-nombre {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.3rem;
+}
+
+/* Precio */
+.cesta-precio {
+    font-size: 1.1rem;
+    color: #ff7f32;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+/* Controles de cantidad */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+    .quantity-controls button {
+        background-color: #ff7f32;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 0.3rem 0.6rem;
+        cursor: pointer;
+        font-weight: bold;
+        transition: all 0.2s;
+    }
+
+        .quantity-controls button:hover {
+            background-color: #e66b1c;
+            transform: scale(1.1);
+        }
+
+    .quantity-controls span {
+        font-weight: bold;
+        min-width: 20px;
+        text-align: center;
+    }
+
+/* Botón eliminar */
+.cesta-btn-eliminar {
+    background-color: transparent;
+    border: 2px solid #ff7f32;
+    color: #ff7f32;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+    .cesta-btn-eliminar:hover {
+        background-color: #ff7f32;
+        color: white;
+        transform: scale(1.05);
+    }
+
+/* Footer fijo */
+.cesta-footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 1000px;
+    background: #fff;
+    box-shadow: 0px -4px 15px rgba(0, 0, 0, 0.1);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Total */
+.cesta-total {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Botón finalizar */
+.cesta-btn-finalizar {
+    background: linear-gradient(90deg, #2196f3, #1769aa);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    padding: 0.9rem 2rem;
+    cursor: pointer;
+    box-shadow: 0px 6px 15px rgba(33, 150, 243, 0.4);
+    transition: all 0.3s;
+}
+
+    .cesta-btn-finalizar:hover {
+        opacity: 0.95;
+        transform: translateY(-2px);
+    }
+
+/* Mensaje de cesta vacía */
+.empty-cart {
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.empty-cart-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: #ff7f32;
+}
+
+.empty-cart h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.empty-cart p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.empty-cart .btn {
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background-color: #ff7f32;
+    transition: all 0.3s;
+}
+
+    .empty-cart .btn:hover {
+        background-color: #e66b1c;
+    }
